@@ -1,1 +1,1 @@
-Welcome to the guide wiki!
+가이드는 사용자가이드, 개발자가이드로 구분하여 작성한다.
