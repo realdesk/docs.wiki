@@ -8,11 +8,6 @@
 
 <english>
 <한글>
-<demo.realgrid.com>
-<demo.realgrid.com>
-
-<demo.realgrid.com>
-
 https://drive.google.com/file/d/1SGcFZ2hRMFMdEK1pGgyLlw0KQnsiLVTn/view?usp=sharing
 
 <help.realgrid.com>
