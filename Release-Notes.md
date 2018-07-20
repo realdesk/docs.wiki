@@ -1,9 +1,12 @@
 ## Release v1.0.720
-- 티켓 목록이 조회될 때 첫 번째 티켓이 자동선택 되는 기능을 `옵션기능`으로 추가
-- 전화번호 검색안되는 오류 수정 [#138](/realgrid/realdesk.kr/issues/138)
+### 기능 수정
+- _티켓 목록이 조회될 때 첫 번째 티켓이 자동선택 되는 기능을 `옵션기능`으로 추가_ (제거)
 - 원본 보기 기능 [#134](/realgrid/realdesk.kr/issues/134), [#148](/realgrid/realdesk.kr/issues/148), [#171](/realgrid/realdesk.kr/issues/171)
+### 오류 수정
 - 티켓의 속성이 변경되어 티켓 목록에서 사라지게 되는 티켓이 계속 오른쪽 뷰에 남아 있게 할 것인지 문제 수정: 다시 사라지도록 ([#65](/realgrid/realdesk.kr/issues/65), [#177](/realgrid/realdesk.kr/issues/177))
 - 키워드 입력시 기존 태그(tags) 필드의 정보가 모두 삭제되는 오류 수정 [#182](/realgrid/realdesk.kr/issues/182))
+- 티켓 번호 조회 페이지에서 selectedTicket이 변경되면 화면이 갱신되는 문제 수정 [#183](/realgrid/realdesk.kr/issues/183))
+- 전화번호 검색안되는 오류 수정 [#138](/realgrid/realdesk.kr/issues/138)
 
 ## Release v1.0.713
 - 미해결 티켓 목록의 my 티켓 구분표시 고객요청 #164
