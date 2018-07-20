@@ -1,5 +1,6 @@
 ## Release v1.0.720
 ### 기능 수정
+- 이메일 채널 스팸관리 기능 [#143](/realgrid/realdesk.kr/issues/143)
 - _티켓 목록이 조회될 때 첫 번째 티켓이 자동선택 되는 기능을 `옵션기능`으로 추가_ (제거)
 - 원본 보기 기능 [#134](/realgrid/realdesk.kr/issues/134), [#148](/realgrid/realdesk.kr/issues/148), [#171](/realgrid/realdesk.kr/issues/171)
 ### 오류 수정
