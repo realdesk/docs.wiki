@@ -1,3 +1,7 @@
+## Release v1.0.727
+### 기능 수정
+- 티켓 필터링
+
 ## Release v1.0.720
 ### 기능 수정
 - __이메일 채널 스팸관리 기능 [#143](/realgrid/realdesk.kr/issues/143)__
