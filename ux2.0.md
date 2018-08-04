@@ -19,6 +19,11 @@ Simple is Best
 ### Landing Page Layout
 #### 메인 이미지
 페이지의 최상단에 리얼데스크의 특징, 최신기능을 한 번 보고 오래 남을 수 있는 카피와 그에 맞는 이미지가 필요하다.
+- 참조할 사이트
+  - https://ko.atlassian.com/software/jira/service-desk
+  - https://channel.io/ko
+  - https://freshdesk.kr/
+  - https://www.zendesk.kr/
 
 예상할 수 있는 카피는
 - 한 곳에 통합된 고객 관리: 이메일, 채팅, 게시판, 전화, SNS에 올라오는 고객요청을 리얼데스크에서 모두 모아서 관리합니다.
