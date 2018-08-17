@@ -11,8 +11,12 @@
 - 리얼데스크의 디자인 기술은 Bootstrap4를 기반으로 작성합니다.
 - 가능한한 디자인과 관련된 플러그인의 사용을 자제합니다.
 
-## 로고
+## Logo
 Simple is Best
+
+## Font
+
+## Colors
 
 ## Layout
 
