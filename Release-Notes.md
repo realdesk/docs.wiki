@@ -1,3 +1,8 @@
+## Release v1.0.803
+### 기능 수정
+- 사용자 필터 기능 추가 [#179](/realgrid/realdesk.kr/issues/179)
+- 티켓 검색 화면 날짜 초기화 기능 수정 [#190](/realgrid/realdesk.kr/issues/190)
+
 ## Release v1.0.727
 ### 기능 수정
 - 티켓 필터링
