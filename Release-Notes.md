@@ -1,5 +1,13 @@
+## Release v1.0.824
+### 기능 추가/수정
+- 기본필터 기능 추가 [#198](/realgrid/realdesk.kr/issues/198)
+- 설정 화면에서 필터 목록의 리스트 순서를 변경할 수 있는 기능 요청 고객요청 기능수정 [#200](/realgrid/realdesk.kr/issues/200)
+
+### 오류 수정
+- 티켓 검색에서 티켓 관리로 넘어가면 이전 티켓 관리 화면이 표시되는 현상 수정 [#199](/realgrid/realdesk.kr/issues/199)
+
 ## Release v1.0.803
-### 기능 수정
+### 기능 추가/수정
 - 사용자 필터 기능 추가 [#179](/realgrid/realdesk.kr/issues/179)
 - 티켓 검색 화면 날짜 초기화 기능 수정 [#190](/realgrid/realdesk.kr/issues/190)
 
