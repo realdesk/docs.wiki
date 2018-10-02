@@ -27,6 +27,7 @@ Simple is Best
   - https://channel.io/ko
   - https://freshdesk.kr/
   - https://www.zendesk.kr/
+  - https://gitple.io/
 
 페이지의 최상단에 리얼데스크의 특징, 최신기능을 한 번 보고 오래 남을 수 있는 카피와 그에 맞는 이미지가 필요하다.
 
