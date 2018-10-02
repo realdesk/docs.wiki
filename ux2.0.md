@@ -59,22 +59,25 @@ Simple is Best
 
 #### 사이드 바 SideBar
 - 데시보드
-- __
-- 티켓 뷰
+- 
+- 티켓
 - 고객관리
 - 통계
-- __
+- 
 - 브랜드 설정
 - 도움말, 지원
 - 리얼데스크 기능수정 (업데이트 history)
 
 #### 데시보드 페이지
 - 기능
-  - 브랜드 목록을 보여준다.
   - 각 브랜드별 각종 카운트를 보여준다.
+    - total: total count of request/response/pending by brand / by channel / by year or month or week.
+    - brand: request count by agents / total request count
+    - 옵션으로 기본뷰를 제어한다.
+    - 간단한 조작으로 조건을 변경한다.
 - 사이드 메뉴는 없다.
 
-#### 티켓뷰 페이지
+#### 티켓 페이지
 - 기능
   - 티켓 필터 목록에서 필터를 선택하면 티켓 목록을 볼 수 있다.
   - 티켓관련 대부분 기능을 수행한다.
@@ -100,6 +103,12 @@ Simple is Best
 #### 브랜드 설정 페이지
 - 기능
   - 브랜드의 설정 기능
+- 사이드 메뉴
+  - 사업자 정보
+  - 청구 정보
+    - price level upgrade
+    - bill (history)
+  - 티켓 화면 설정
 
 #### 기술지원 페이지
 - 리얼데스크 기술지원 요청관리
